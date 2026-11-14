@@ -50,7 +50,7 @@ Intution:
 
 */
 
-// first solution:
+// first solution: nlogm
 
 class Solution {
     public boolean searchMatrix(int[][] matrix, int target) {
@@ -84,7 +84,7 @@ class Solution {
     }
 }
 
-// second solution
+// second solution n+m
 
 class Solution {
     public boolean searchMatrix(int[][] matrix, int target) {

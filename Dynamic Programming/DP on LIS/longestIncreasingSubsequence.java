@@ -106,7 +106,8 @@ class Solution {
     yaha dp ka mtlb ye hai ki kisi index i par jo value hogi, vo i tak ka sabse max possible
     lis length hai, joki dp[n-1] ni bhi ho skti hai.
 */
-// more optimised solution 
+
+// more optimised solution still n^2
 
 class Solution {
     public int lengthOfLIS(int[] nums) {
@@ -133,4 +134,49 @@ class Solution {
 
         return max;
     }
+}
+
+// n log n solution
+
+class Solution {
+    public int lengthOfLIS(int[] nums) {
+        int tails[] = new int[nums.length];
+        int tailLen = 0;
+        
+        for(int i = 0; i < nums.length; i++){            
+            int low = 0;
+            int high = tailLen;
+            
+            // ahar <= rakhoge to to tailLen, high and low
+            // same ho jaege and equal ho jaege. isse hoga ye ki mid me
+            // koi number insert ho jaega jabki hona chahiye 
+            // first index se haina. tabhi
+            while(low < high){
+                int mid = (low+high)/2;
+
+                if(tails[mid] < nums[i]){
+                    low = mid+1;
+                }else{
+                    high = mid;
+                }
+            }
+
+            // bhai tailLen == low ka mtlb hai
+            // ki yrr jitne existing elements the
+            // tail me current number unse sabse bada hai and naye index par store 
+            // hoga tabhi jitni cur len hai array ki low bhi vahi ruka hai aakr.
+            // tabhi len++;
+            if(tailLen == low){
+                tailLen++;
+            }
+
+            // ye common isliye kyuki agar low != len to bhai existing number
+            // replace hoga else naya number add hoga.
+            tails[low] = nums[i];
+        }
+
+        return tailLen;
+        
+    }
+    
 }
