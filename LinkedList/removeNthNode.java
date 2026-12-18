@@ -26,6 +26,26 @@ Intution:
     jab tak fast null ni ho jata
 5. Jese hi fast null hoga tab slow.next = slow.next.next kar do and dummy.next return kar do.
 
+
+
+Tumko pata hai isme fast and slow pointer kyu work kiya?
+
+Intution dekhoge agar to hum pehle fast pointer ko by n move kar rahe hai
+
+then jab n == 0 ho jata hai tab fast and slow pointer ko vapas se by 1 move karte hai
+abhi jab hum by 1 move karna start krte hai dono pointers ko to soch kar batao slow and fast
+pointer ke beech kitne diff hoga?
+
+Ans hai n diff hoga, agree?
+
+Abhi jab fast.next == null hota hai means hum last node par aa chuke hai still
+
+slow pointer jo hoga vo fast se n steps pehle hoga correct.
+
+To bhai slow par humko nth node mil gyi hai from last.
+
+Ye hai asli intuition
+
 Khatam
 */
 

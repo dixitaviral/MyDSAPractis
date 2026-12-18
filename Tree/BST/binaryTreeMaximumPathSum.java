@@ -39,7 +39,7 @@ Intution:
                                   2
                                  / \
                                 4   5
-            b. Bhai 4-2-5 to theen hai but 2 ke upar 1 ye kesa path hua path linear ek line me hoga na 
+            b. Bhai 4-2-5 to theek hai but 2 ke upar 1 ye kesa path hua path linear ek line me hoga na 
                 uski or branches kese hogi.
             c. Which means ye path 4-2-5 ko humko return ni krna hai bas agar ye path ki value max hai
                 to ans me store kar lo.
@@ -61,7 +61,7 @@ Intution:
         ni consider karege.
     d. Ye smjho ki 2 and 3 condition jo hai uska max return condition me jaega baki i vali condition se sirf
         ans consider krna hai.
-    d. To ab baat krte hai base condition ki vo hogi if (node == null) return null.
+    d. To ab baat krte hai base condition ki vo hogi if (node == null) return 0.
 */
 
 /**

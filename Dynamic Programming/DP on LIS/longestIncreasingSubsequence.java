@@ -117,7 +117,6 @@ class Solution {
         int dp[] = new int[n];
 
         Arrays.fill(dp, 1);
-        Arrays.fill(count, 1);
 
         for(int i = 0; i < n; i++){
             for(int j = 0; j < i; j++){
@@ -147,7 +146,7 @@ class Solution {
             int low = 0;
             int high = tailLen;
             
-            // ahar <= rakhoge to to tailLen, high and low
+            // agar <= rakhoge to to tailLen, high and low
             // same ho jaege and equal ho jaege. isse hoga ye ki mid me
             // koi number insert ho jaega jabki hona chahiye 
             // first index se haina. tabhi

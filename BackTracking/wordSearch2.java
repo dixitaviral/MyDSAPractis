@@ -1,9 +1,8 @@
 /*
     Given an m x n board of characters and a list of strings words, return all words on the board.
 
-Each word must be constructed from letters of sequentially adjacent cells, where adjacent cells are horizontally or vertically neighboring. The same letter cell may not be used more than once in a word.
-
- 
+Each word must be constructed from letters of sequentially adjacent cells, where adjacent cells are horizontally or vertically neighboring.
+The same letter cell may not be used more than once in a word.
 
 Example 1:
 
@@ -67,7 +66,7 @@ isko TrieNode Object like dekho to aisa dikhega
 Smjh rahe ho, jo common unko dobara store ni kiya, and ek tree like structure bana diya.
 
 Idea yahi hai, ki pehle trie dictionary bana lete hai, then har cell lege and check karege ki current cell path 
-means current se up ya down ya left ya right, karte karte agar kisi TrieNode character object par word != null. Bs 
+means current se up ya down ya left ya right, karte karte agar kisi TrieNode character object par word != null. Bs
 mil gaya word and store kar lege.
 
 Abhi baat ye ki word kese add karege, agar path match ho gaya, simple hai. TrieNode me 2 variable hai, ek array[26]
@@ -76,8 +75,6 @@ krte time ki word store ho gaya hai, to last character ke sath word variable me 
 dikhaya hai.
 
 Abhi Chalo trie smjhte hai.
-
-
 
 class TrieNode{
     

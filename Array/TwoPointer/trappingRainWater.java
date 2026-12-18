@@ -43,6 +43,14 @@ Simple, sbse pehle min wall nikalo max walls from both side se, then current i a
 index ki choti size vali wal se minus kar do.
 
 
+easily bas ek baat dimaag me rakho ki tumko beech vali building ke bare me ni sochna hai
+left max nikal from left pointer and rightmax nikalo from right pointer.
+
+then current left height choti hai ya equal hai right vali se to to min of leftmax and rightmax - height[i]
+min kyu kyuki jo deewar choti hai utna hi pani bharega
+
+else min of leftmax, rightmax - height[j]
+
 */
 
 

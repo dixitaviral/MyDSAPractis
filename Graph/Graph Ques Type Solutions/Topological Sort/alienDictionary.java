@@ -53,7 +53,7 @@ Intution:
         vi. to si order hoga arnab atif.
         vii. Abhi tum kahoge aise to r and t me r < t ka relation smjh aaya but uske bad jo n and i hai
                 uska same relation ni bana kyuki n is not < i.
-        viii. Mene kaha ha ekdm ni keh re ho aisa kyu ni. Aao smjhte hai.
+        viii. Mene kaha ha ekdm si keh re ho aisa kyu ni. Aao smjhte hai.
         ix. Isko likh kar ni smjha skta mai, bas itna smjho ki agar tumko asli dictionary me
             atif and arnab dhundna hoga. To tum kese dhundoge.
         x. Sabse pehle a wale words, then ar and at vale words. Abhi ar vale jo words hai
@@ -80,7 +80,7 @@ Intution:
         graph kahn's algo bhi soch lena.
     e. chalo aage dekhte hai intution.
     f. Intution ekdm simple hai:
-        i. Sabse pehle ek bana lo jo ki tumko ek graph kind of bana dega.
+        i. Sabse pehle ek map bana lo jo ki tumko ek graph kind of bana dega.
         ii. Map banana hai character and set of characters ka, hum list bhi use kr sakte the iske
             ander but set isliye use kar rahe hai ki characters repeat na ho jae.
         iii. Abhi simple ek compare method bana lo usme string ko compare kar lo, kese krna hai
@@ -95,18 +95,18 @@ Intution:
             f. else false return kar do.
             g. Accha ek or cheez ki man lo string 1, 3 length ki hui and string 2 hui 4 length ki.
             h. Abhi length change krne se character ki ordering thori change ho jaegi, to for loop
-                chala for comparison till min length of both strings.
+                chalao for comparison till min length of both strings.
             i. Also kahn's algo ki bat kar rahe or indegree array na bane aise kese, to indegree array
                 bana lo and use entry kar do only if map.computeIfAbsent true return kare. Aisa isliye 
                 kar rahe hai ki man lo do bar w < r w < r aa gaya to indegree 2 ya zada bar same
                 sequence par increment na kare.
             j. True return karne ka mtlb hai ki entry hui hai map and tabhi indegree[ch - 'a'] kar do.
-            k. bas ye entry hone bad true return kar do
+            k. bas ye entry hone ke bad true return kar do
             l. abhi man lo loop pura chal gaya uske bad bhi mismatch ni mila tab do condition banti hai.
             m. Ek to s1 length > s2 length jese aaab and aaa to ye case me lexicographical order
                 hi gadbad hai, to return false.
             n. Abhi s1 length <= s2 length to return true
-        iv. Abhi indegree array to banega hi kahn's algo me, to indegree array tum 26 length ka banege
+        iv. Abhi indegree array to banega hi kahn's algo me, to indegree array tum 26 length ka banaege
             kyuki alphabets ki indegree banani hogi tumko.
         v. fir ye bhi to dekho ki sare letters ni hoge word list me to tum pehle indegree ko -1 se
             fill kar do.
@@ -156,7 +156,7 @@ class Solution {
         // false hum tabhi return kar rahe compare se jab s1 length > s2 length.
         // jo ki correctly lexicographically sorted ni hai.
         // aisa ni hai ki ho ni skta tha, jese words hai aabbbb and aabc
-        // ye valid hai agar aisa kuch hota to return true hoga kyuki pehle hum mistamch hi check ka
+        // ye valid hai agar aisa kuch hota to return true hoga kyuki pehle hum mistamch hi check kar
         // rahe hai agar mismatch ni mila to s1 length > s2 length check hoga and return false.
         // iske alava ek or condition hai last me return true ki
         // words hai aaa aaab, to ye valid sequence hai to true aaega.

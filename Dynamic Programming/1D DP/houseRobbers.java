@@ -29,7 +29,7 @@ Intution:
         ghar and so on.
     c. To ye ho gyi tmhri do choices, abhi iski base condition dekhte hai ki agar i index 
         nums.length ke barabar ya usse zada ho gaya to return 0.
-    d. Ek is condition b point ke pehle lagegi jo ye bataegi ki man lo tu dusre ghar me 
+    d. Ek if condition b point ke pehle lagegi jo ye bataegi ki man lo tu dusre ghar me
         chori krne gye to hoga nums[i+1], par agar i+1 exist hi na kare to code fatega
         isliye ek overflow check laga do ki if (i+1 < nums.length) then b point likho.
     e. Now last me max of amount between point a and b jo aee vo return kar do.

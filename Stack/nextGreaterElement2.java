@@ -70,3 +70,40 @@ class Solution {
         return res;
     }
 }
+
+
+// more intuitive solution
+
+class Solution {
+    public int[] nextGreaterElements(int[] nums) {
+        Stack<Integer> stack = new Stack();
+        int ans[] = new int[nums.length];
+
+        Arrays.fill(ans,-1);
+
+        int n = nums.length;
+
+        int count = n;
+
+        for(int i = 0; i < n*2; i++){
+            if(count == -1) break;
+
+            while(!stack.isEmpty() && nums[stack.peek()] < nums[i%n]){
+                ans[stack.pop()] = nums[i%n];
+                count--;
+            }
+
+            // bhai stack me i jab n-1 hoga to vo
+            // element reh jaege jinka greater ni mila
+            // abhi tum uss case me serach kar skte ho circular
+            // me but dobara same number push ni kar skte kyuki
+            // kuch numbers ka greater already tumko mil gaya hoga
+            // unki galat value aa skti hai.
+            // hence below check is there
+            if(i < n)
+                stack.push(i);
+        }
+
+        return ans;
+    }
+}

@@ -133,7 +133,7 @@ aisa ni hai mtlb hamare pas stops bache hue hai to bhai use karo queue me dalo s
 
 Badhiya ho jaega. Haina?
 
-Bhai yahi mujhe bhi laga tha hamesha yahi solution likh deta tha is question ke liye.
+Bhai yahi mujhe bhi lagta tha hamesha yahi solution likh deta tha is question ke liye.
 
 Or jo cheez batane ja ra hu vo hamesha dekh kar krta tha but doabara same ques karo to click ni karta tha.
 
@@ -165,7 +165,7 @@ Yahi concept hai 2d array ka. Isiliye ques me kuch test cases hai jo isi 2d arra
 Sabse neeche mene 2d array vala solution bhi diya hai.
 */
 
-// Almost optimized
+// Almost optimized, but not a working solution kyuki isme 2d array lagega of dist and stops ka
 class Solution {
     public int findCheapestPrice(int n, int[][] flights, int src, int dst, int k) {
         Map<Integer, Map<Integer, Integer>> map = new HashMap();
@@ -304,7 +304,7 @@ Aao bhai ek optimal approach dekhte hai for taking out cheapest stops with k fli
     a. k jo diya hai ques me, vo keh ra hai bhai k stops me hi pohoch skte ho.
     b. abhi k stops mtlb ki beech me tum k nodes par hi ruk skte ho usse jada ni.
     c. Par ques me to edges di hoti hai.
-    d. to agar k ke respoect me edges nikaloge to soccho kitni edges niklegi.
+    d. to agar k ke respect me edges nikaloge to soccho kitni edges niklegi.
     e. Chalo agar 0 stops me pohochna hai, to kitni edge traverse karoge, 1 right src to dst ek edge to aaegi hi.
     f. Aise hi man lo 1 stops hai to 1 node beech me ruk skte ho, to kitni edges hui, src to node to dst, total edges hui 2.
     g To idea ye mila ki k stops hai to humko k+1 edges tak hi traverse krna hai.
