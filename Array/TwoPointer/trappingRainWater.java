@@ -43,6 +43,14 @@ Simple, sbse pehle min wall nikalo max walls from both side se, then current i a
 index ki choti size vali wal se minus kar do.
 
 
+easily bas ek baat dimaag me rakho ki tumko beech vali building ke bare me ni sochna hai
+left max nikal from left pointer and rightmax nikalo from right pointer.
+
+then current left height choti hai ya equal hai right vali se to to min of leftmax and rightmax - height[i]
+min kyu kyuki jo deewar choti hai utna hi pani bharega
+
+else min of leftmax, rightmax - height[j]
+
 */
 
 
@@ -71,5 +79,38 @@ class Solution {
 
         return water;
         
+    }
+}
+
+// more easy solution
+/*
+1. LeftMax and rightmax nikalo
+2. agar left chota to height current - leftmax
+3. Agar right chota to height curret - rightmax
+*/
+class Solution {
+    public int trap(int[] height) {
+        int i = 0; 
+        int j = height.length-1;
+        int leftMax = 0;
+        int rightMax = 0;
+
+        int water = 0;
+
+        while(i < j && j < height.length){
+            leftMax = Math.max(height[i], leftMax);
+            rightMax = Math.max(height[j], rightMax);
+
+            if(leftMax > rightMax){
+                water += rightMax - height[j];
+                j--;
+            }else if(rightMax >= leftMax){
+                water += leftMax - height[i];
+                i++;
+            }
+        }
+
+        return water;
+
     }
 }
